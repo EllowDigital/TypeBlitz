@@ -1,4 +1,0 @@
-Pillow==13.0.0; python_version >= "3.11"
-Pillow<13; python_version < "3.11"
-requests==2.34.2
-ttkthemes==3.3.0
